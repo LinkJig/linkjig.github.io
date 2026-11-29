@@ -179,7 +179,7 @@ main.home { max-width:1080px; }
 </details>
 <h2>Red</h2>
 <details><summary>¿Cómo me conecto a un equipo de mi red (TCP)?</summary>
-<p>Elige <strong>Red</strong>, escribe el nombre de host o la dirección IP y el puerto, y conéctate. LinkJig se conecta como cliente TCP, por ejemplo a un ESP32 o a un puente serie↔Wi-Fi. <strong>Buscar</strong> en <strong>Dispositivos en esta red</strong> muestra los equipos de tu red: los que se anuncian por mDNS (como <code>esp32.local</code>) y los que responden en puertos habituales, con el fabricante en Windows; toca un puerto para rellenar el formulario. El TCP plano no va cifrado: cualquiera en la misma red puede leerlo.</p>
+<p>Elige <strong>Red</strong>, escribe el nombre de host o la dirección IP y el puerto, y conéctate. LinkJig se conecta como cliente TCP, por ejemplo a un ESP32 o a un puente serie↔Wi-Fi. Los equipos que se anuncian por mDNS (como <code>esp32.local</code>) aparecen en <strong>En esta red</strong> después de pulsar <strong>Buscar</strong>. El TCP plano no va cifrado: cualquiera en la misma red puede leerlo.</p>
 </details>
 <details><summary>¿Cómo me conecto al Wi-Fi propio de un módulo (ESP32, AI-Thinker)?</summary>
 <p>En <strong>Red</strong>, toca <strong>Escanear</strong> en la sección Wi-Fi y luego la red del módulo. Escribe su contraseña una vez; con <strong>Recordar contraseña</strong> activado, la próxima vez basta un toque. Tras unirte, LinkJig rellena la dirección del módulo (normalmente <code>192.168.4.1</code>): pulsa <strong>Conectar</strong>. La conexión guardada recuerda el Wi-Fi, así que después un toque se une a la red y conecta. En Android, el primer escaneo pide el permiso de Ubicación: Android solo muestra redes Wi-Fi a las apps que lo tienen. LinkJig nunca lee tu ubicación.</p>
@@ -204,7 +204,7 @@ main.home { max-width:1080px; }
 <p>Las teclas de control son bytes sueltos: Ctrl+C es <code>\x03</code>, Ctrl+D es <code>\x04</code> y Ctrl+Z es <code>\x1A</code> (Esc es <code>\e</code>). En modo texto (ASCII) escribe <code>\x03</code>, o cambia a HEX y escribe <code>03</code>; pon el fin de línea en <strong>Sin EOL</strong> si el dispositivo espera el byte solo. Guárdalo como macro para enviarlo con un toque. En Windows, Ctrl+C en el terminal copia la selección; no envía nada.</p>
 </details>
 <details><summary>¿LinkJig puede añadir el checksum o CRC por mí?</summary>
-<p>Sí. Elige un checksum en la barra de envío (SUM8, XOR8, CRC-8, CRC-16/MODBUS, CRC-16/CCITT-FALSE o CRC-32); se añade después de tus datos y antes del fin de línea, y la vista previa muestra el resultado. La <strong>Calculadora de checksum</strong> de Ajustes → Utilidades funciona con cualquier byte sin enviar nada. En el mismo menú, <strong>Formato de trama</strong> define la cabecera y la posición, el alcance y el orden de bytes del checksum. La calculadora también admite su propia CRC (una gratis, más con Pro), la escribe en código C y lee los parámetros de código C pegado.</p>
+<p>Sí. Elige un checksum en la barra de envío (SUM8, XOR8, CRC-8, CRC-16/MODBUS, CRC-16/CCITT-FALSE o CRC-32); se añade después de tus datos y antes del fin de línea, y la vista previa muestra el resultado. La <strong>Calculadora de checksum</strong> de Ajustes → Utilidades funciona con cualquier byte sin enviar nada.</p>
 </details>
 <details><summary>¿Por qué los datos recibidos se dividen en varias líneas (o se juntan en una)?</summary>
 <p>LinkJig agrupa los bytes recibidos en paquetes. Por defecto, un paquete termina cuando no llegan datos durante 20 ms (<strong>Pausa</strong>). En Ajustes → Delimitación de paquetes puedes dividir por bytes delimitadores (por ejemplo <code>0D 0A</code>) o mostrar cada lectura tal como llega (<strong>Raw</strong>).</p>
@@ -228,31 +228,6 @@ main.home { max-width:1080px; }
 <details><summary>¿Cuánto historial guarda el terminal?</summary>
 <p>Se ajusta en Ajustes → Terminal → <strong>Líneas en memoria</strong>, de 1.000 a 1.000.000 líneas (100.000 por defecto en Windows, 20.000 en teléfonos). Cuando se llena, se van primero las líneas más antiguas. Para sesiones más largas, activa <strong>Guardar cada sesión en disco</strong>: el log no tiene ese límite y se divide en archivos de 5 MB.</p>
 </details>
-<h2>Herramientas</h2>
-<details><summary>¿Puede LinkJig hablar Modbus?</summary>
-<p>Sí. Abre <strong>Modbus</strong> desde el menú ⋯ del terminal o la paleta de comandos. Es un maestro Modbus sobre la conexión que ya tienes: RTU en conexiones serie, TCP en una conexión TCP (la trama se elige sola y se puede cambiar). Puedes leer y escribir bobinas, entradas discretas, registros de retención y de entrada (funciones 01-06, 15, 16), mostrar los valores como UINT16, INT16, HEX, BIN, entero de 32 bits o float con cualquier orden de palabras, y repetir una lectura cada 0,5-5 s. <strong>Enviar al gráfico</strong> dibuja cada valor leído. El dispositivo de demostración incluye un simulador Modbus para probar sin hardware.</p>
-</details>
-<details><summary>¿Puede LinkJig hablar con un broker MQTT?</summary>
-<p>Sí. Abre <strong>MQTT</strong> desde el menú ⋯ del terminal o la paleta de comandos. Indica host y puerto del broker (TLS opcional), suscríbete a un filtro como <code>#</code> y publica con QoS 0-2 y retain. Los mensajes llegan como líneas de terminal, se pueden filtrar, y los números del contenido (también dentro de JSON) se dibujan en la gráfica, una línea por tema. La contraseña nunca se guarda. El broker de demostración de este dispositivo publica <code>demo/temperature</code> y <code>demo/humidity</code> para probar sin red.</p>
-</details>
-<details><summary>¿Puede LinkJig grabar un ESP8266 o ESP32?</summary>
-<p>Sí. Conecta un puerto serie cableado a la UART de la placa (adaptador USB-serie o un teléfono con cable OTG), abre <strong>Grabador ESP</strong>, elige un archivo <code>.bin</code> y el offset de flash, y escribe. LinkJig puede entrar en modo de descarga con DTR/RTS, detecta el chip, comprueba el resultado con MD5 (en ESP32; el cargador integrado del ESP8266 no puede) y reinicia la placa. Usa solo el cargador integrado del chip, así que no puede leer el contenido anterior: no se hace copia de seguridad y LinkJig pide confirmación antes de sobrescribir. Otros chips (ESP32-S2, S3, C3…) se indican como no compatibles. LinkJig es software independiente y no está afiliado a Espressif.</p>
-</details>
-<details><summary>¿Puedo leer sensores I2C o programar flash SPI?</summary>
-<p>Sí, con un adaptador USB CH341A, en Windows y en Android con cable OTG. <strong>Escanear bus</strong> lista las direcciones I2C que responden; los chips conocidos reciben una tarjeta: BMP280 (temperatura, presión), relojes DS1307/DS3231 (leer, ajustar con la hora del PC o del teléfono) y EEPROM AT24C (leer, escribir, copiar, restaurar). En la flash SPI puedes copiar todo el chip a un archivo, borrar, escribir un archivo y verificar. Antes de cualquier borrado o escritura LinkJig te hace guardar primero una copia y te pide confirmación. Además: MPU-6050 (aceleración, giro, temperatura), ADS1115 (cuatro entradas analógicas) y una pantalla OLED SSD1306 donde puedes escribir texto o un patrón de prueba. El panel del reloj DS1307 y el del OLED están bloqueados: en Android cada uno se abre para siempre tras dos anuncios cortos en vídeo que tú eliges ver; en el ordenador se introduce el código del teléfono. El BMP280, la lectura y escritura directa de registros y tus propios perfiles de chip no están bloqueados.</p>
-</details>
-<details><summary>¿Puedo añadir chips que LinkJig no conoce o usar perfiles de otras personas?</summary>
-<p>Sí. Abre <strong>Ajustes → Perfiles de dispositivo</strong>. <strong>Propios</strong> admite un archivo <code>.ljdev</code> (<strong>Importar archivo</strong>) o texto pegado (<strong>Pegar texto</strong>). <strong>Comunidad</strong> lista los perfiles de la biblioteca firmada; no se descarga nada hasta que pulsas <strong>Buscar perfiles nuevos</strong> y luego <strong>Descargar</strong>. <strong>Revisar</strong> (y Descargar) muestra primero qué enviaría el perfil, qué registros escribe y qué riesgo tiene, y solo lo guarda si aceptas. Un perfil son solo datos y nunca ejecuta código. Uno que ningún mantenedor ha revisado muestra una franja naranja y, antes de su primera escritura, ves los bytes exactos y confirmas. "Parece seguro" nunca significa que funcione con tu chip.</p>
-</details>
-<details><summary>¿Cómo grafico mis datos?</summary>
-<p>Imprime las lecturas como <code>nombre=valor</code> (por ejemplo <code>temp=23.5 hum=48</code>) y abre <strong>Gráfico</strong>. Cada nombre es una serie. Usa pausa, zoom y cursor, y luego exporta CSV o PNG. Las lecturas de Modbus e I2C se pueden enviar a la misma gráfica. <strong>Disparo</strong> dibuja una línea de nivel y pausa el gráfico en el primer cruce; <strong>Medir</strong> muestra mínimo, máximo, media y pico a pico del rango visible.</p>
-</details>
-<details><summary>¿Puedo ocultar las líneas que no necesito?</summary>
-<p>Sí. El <strong>Filtro</strong> muestra u oculta líneas que empiezan por un patrón, lo contienen o coinciden con él (expresión regular o prefijo HEX), por longitud o solo los primeros N caracteres. Las líneas que envías y las de estado siempre se ven. El filtro se guarda en el perfil y la gráfica también lo usa.</p>
-</details>
-<details><summary>¿Puedo usar dos conexiones a la vez?</summary>
-<p>Sí. Abre <strong>Terminal doble</strong> desde el menú ⋯ del terminal. Cada terminal se conecta por su cuenta: por ejemplo, un módulo ESP en un puerto serie en uno y su servidor TCP por Wi-Fi en el otro, o dos puertos serie en un PC. En una pantalla ancha aparecen lado a lado; en el teléfono, como pestañas. <strong>Línea de tiempo combinada</strong> muestra ambos en una sola línea de tiempo y empareja lo que un lado envía con donde el otro lo recibe, con el retardo. En Android solo puede haber una conexión USB serie, USB HID o Bluetooth clásico abierta a la vez; usa red o BLE para la segunda.</p>
-</details>
 <h2>Módulos</h2>
 <details><summary>¿Qué es un módulo?</summary>
 <p>Un paquete listo para un tipo de equipo: comandos de uso diario con explicaciones breves y tareas como una revisión de estado de solo lectura. Los primeros cubren módulos AT, placas ESP8266 con el firmware AT de Espressif (ESP-01, NodeMCU) y el equipo Demo integrado. Abre <strong>Módulos</strong>, elige el tuyo y conéctate. Los comandos difíciles de deshacer preguntan antes de enviarse. ¿No está tu equipo? <strong>Solicitar un módulo</strong> abre un correo para nosotros.</p>
@@ -262,10 +237,10 @@ main.home { max-width:1080px; }
 </details>
 <h2>Macros, disparadores y escenarios</h2>
 <details><summary>¿Qué es una macro?</summary>
-<p>Un comando guardado en un botón. Tócalo en la barra de macros bajo el terminal o pulsa F1–F12 en Windows. Mayús+F1–F12 edita la macro. En la página Macros, F1–F12 solo la edita.</p>
+<p>Un comando guardado en un botón. Tócalo en la barra de macros bajo el terminal o pulsa F1–F12 en Windows. Mayús+F1–F12 edita la macro.</p>
 </details>
 <details><summary>¿Qué es un disparador?</summary>
-<p>Una regla que revisa cada paquete recibido buscando un texto, una línea exacta, bytes HEX (con comodines <code>??</code>), un número en un rango o, para usuarios avanzados, una regex. Cuando coincide, LinkJig puede enviar una respuesta, marcar la línea en el log, emitir un pitido, guardar una captura o detener un escenario en curso. Úsalos para responder automáticamente a un equipo o para simular uno.</p>
+<p>Una regla que revisa cada paquete recibido buscando un patrón de texto, hex (con comodines <code>??</code>) o regex. Cuando coincide, LinkJig puede enviar una respuesta, marcar la línea en el log, emitir un pitido, guardar una captura o detener un escenario en curso. Úsalos para responder automáticamente a un equipo o para simular uno.</p>
 </details>
 <details><summary>¿Qué es un escenario?</summary>
 <p>Una prueba repetible. Cada paso envía un mensaje, espera la respuesta esperada dentro de un tiempo límite y marca el paso como PASS o FAIL. Tú eliges qué pasa ante un fallo (continuar, reintentar o detener) y cuántas vueltas ejecutar. Guarda el resultado como informe de texto o tabla CSV.</p>
@@ -281,7 +256,7 @@ main.home { max-width:1080px; }
 </details>
 <h2>Logs y archivos</h2>
 <details><summary>¿Dónde están mis logs?</summary>
-<p>El registro automático de sesiones está desactivado por defecto; activa <strong>Guardar cada sesión en disco</strong> en Ajustes → Terminal. En Windows, los logs van a <code>Documents\LinkJig\logs</code> (los registros de disparadores, en <code>trigger-logs</code>). En Android quedan dentro de la app; en la pantalla Logs, <strong>Guardar una copia…</strong> te permite enviar un log o guardarlo en otro sitio. También puedes guardar el terminal actual desde su menú en cualquier momento (Ctrl+Mayús+S en Windows).</p>
+<p>El registro automático de sesiones está desactivado por defecto; activa <strong>Guardar cada sesión en disco</strong> en Ajustes → Terminal. En Windows, los logs van a <code>Documents\LinkJig\logs</code> (las capturas de disparadores, en <code>snapshots</code>). En Android quedan dentro de la app; en la pantalla Logs, <strong>Guardar una copia…</strong> te permite enviar un log o guardarlo en otro sitio. También puedes guardar el terminal actual desde su menú en cualquier momento (Ctrl+Mayús+S en Windows).</p>
 </details>
 <details><summary>TXT, CSV o RAW: ¿qué guarda cada uno?</summary>
 <p>TXT guarda el terminal tal como lo ves, con horas y etiquetas RX/TX. CSV guarda un paquete por fila con hora, dirección, longitud, hex y texto, para una hoja de cálculo. RAW guarda solo los bytes recibidos, tal como llegaron: cada byte, <code>0x00</code> incluido, sin nada entre paquetes.</p>
@@ -317,9 +292,6 @@ main.home { max-width:1080px; }
 </details>
 <details><summary>¿Cómo informo de un problema?</summary>
 <p>Ajustes → Ayuda → <strong>Enviar comentarios</strong> abre tu app de correo con el informe en el mensaje; primero lo lees tú. Sin app de correo, usa <strong>Crear informe de problema</strong> para copiarlo y escribe a <a href="mailto:linkjig.app@gmail.com.">linkjig.app@gmail.com.</a> Si la app se cerró sola, añade también el informe de <strong>Informes de fallos</strong>, en el mismo menú. El informe contiene datos de la app, del sistema, de la conexión y de los dispositivos conectados: nunca datos del terminal, números de serie ni direcciones.</p>
-</details>
-<details><summary>Marcas</summary>
-<p>Espressif, Modbus, MQTT, Bluetooth, Nordic, Microchip y FTDI son marcas de sus respectivos propietarios; LinkJig no está afiliado con ellos.</p>
 </details>
 </main></body>
 </html>

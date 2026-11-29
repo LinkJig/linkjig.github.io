@@ -125,7 +125,7 @@ main.home { max-width:1080px; }
 <p>Windows: seri portlar ve USB-seri adaptörler, Bluetooth LE, USB HID cihazlar ve TCP. Android: USB-OTG üzerinden USB-seri adaptörler, Bluetooth LE ve TCP. Yerleşik <strong>Demo</strong> cihazı gerçek bir kart gibi cevap verir; her şeyi donanım olmadan deneyebilirsiniz.</p>
 </details>
 <details><summary>Elimde cihaz yok. Uygulamayı nasıl denerim?</summary>
-<p>Cihazlar'ı açıp <strong>Demo</strong>'ya bağlanın. Gönderdiğinizi geri yollar ve birkaç komuta cevap verir. Senaryolar ekranında <strong>Demo senaryosunu yükle</strong> deyip <strong>Çalıştır</strong>'a basın; eksiksiz bir başarılı/başarısız testini görürsünüz.</p>
+<p>Cihazlar'ı açıp <strong>Demo</strong>'ya bağlanın. Gönderdiğinizi geri yollar ve birkaç komuta cevap verir. Senaryolar ekranında <strong>Demo senaryoyu yükle</strong> deyip <strong>Çalıştır</strong>'a basın; eksiksiz bir geçti/kaldı testini görürsünüz.</p>
 </details>
 <details><summary>Klasik Bluetooth (HC-05, HC-06) destekleniyor mu?</summary>
 <p>Bu sürümde hayır. LinkJig Bluetooth LE modülleriyle (HM-10, ESP32, nRF ve benzerleri) konuşur. Klasik Bluetooth seri bağlantı planlanıyor. <strong>Modüller</strong>'deki <strong>HC-05 modülü</strong> yine de kartı AT modunda USB seri adaptör üzerinden ayarlar (ad, PIN, hız, iki kartı eşleme).</p>
@@ -179,7 +179,7 @@ main.home { max-width:1080px; }
 </details>
 <h2>Ağ</h2>
 <details><summary>Ağımdaki bir cihaza (TCP) nasıl bağlanırım?</summary>
-<p><strong>Ağ</strong>'ı seçin, ana bilgisayar adını veya IP adresini ve portu girip bağlanın. LinkJig TCP istemcisi olarak bağlanır — ör. bir ESP32'ye ya da seri↔Wi-Fi köprüsüne. <strong>Bu ağdaki cihazlar</strong> altındaki <strong>Bul</strong> ağınızdaki cihazları listeler: kendini mDNS ile duyuranları (ör. <code>esp32.local</code>) ve yaygın cihaz portlarında cevap verenleri, Windows'ta üretici adıyla; bir porta dokunmak formu doldurur. Ham TCP şifresizdir: aynı ağdaki herkes okuyabilir.</p>
+<p><strong>Ağ</strong>'ı seçin, ana bilgisayar adını veya IP adresini ve portu girip bağlanın. LinkJig TCP istemcisi olarak bağlanır — ör. bir ESP32'ye ya da seri↔Wi-Fi köprüsüne. Kendini mDNS ile duyuran cihazlar (ör. <code>esp32.local</code>) <strong>Bul</strong>'a bastıktan sonra <strong>Bu ağda</strong> altında görünür. Ham TCP şifresizdir: aynı ağdaki herkes okuyabilir.</p>
 </details>
 <details><summary>Bir modülün kendi Wi-Fi'sine (ESP32, AI-Thinker) nasıl bağlanırım?</summary>
 <p><strong>Ağ</strong> ekranında Wi-Fi bölümündeki <strong>Tara</strong>'ya, sonra modülün ağına dokunun. Şifresini bir kez girin; <strong>Şifreyi hatırla</strong> açıksa bir dahaki sefere dokunmak yeter. Katıldıktan sonra LinkJig modülün adresini (genellikle <code>192.168.4.1</code>) doldurur: <strong>Bağlan</strong>'a basın. Kayıtlı bağlantı Wi-Fi'yi hatırlar; sonra tek dokunuş ağa katılır ve bağlanır. Android'de ilk tarama Konum izni ister: Android Wi-Fi ağlarını yalnızca bu izne sahip uygulamalara gösterir. LinkJig konumunuzu asla okumaz.</p>
@@ -204,7 +204,7 @@ main.home { max-width:1080px; }
 <p>Kontrol tuşları tek birer bayttır: Ctrl+C <code>\x03</code>, Ctrl+D <code>\x04</code>, Ctrl+Z <code>\x1A</code> (Esc <code>\e</code>). Metin (ASCII) kipinde <code>\x03</code> yazın ya da HEX'e geçip <code>03</code> yazın; cihaz baytı tek başına bekliyorsa satır sonunu <strong>EOL yok</strong> yapın. Tek dokunuşla göndermek için makro olarak kaydedin. Windows'ta terminaldeki Ctrl+C seçimi kopyalar; hiçbir şey göndermez.</p>
 </details>
 <details><summary>LinkJig checksum veya CRC'yi kendisi ekleyebilir mi?</summary>
-<p>Evet. Gönderme çubuğunda bir checksum seçin (SUM8, XOR8, CRC-8, CRC-16/MODBUS, CRC-16/CCITT-FALSE veya CRC-32); verinizin arkasına, satır sonundan önce eklenir ve önizleme sonucu gösterir. Ayarlar → Araçlar'daki <strong>Checksum hesaplayıcı</strong> göndermeden herhangi bir bayt dizisi üzerinde çalışır. Aynı menüdeki <strong>Çerçeve düzeni</strong> başlığı ve checksum’ın yerini, kapsamını, bayt sırasını belirler. Hesaplayıcı kendi CRC’nizi de alır (biri ücretsiz, fazlası Pro ile), C kodunu yazar ve yapıştırdığınız C kodundan parametreleri okur.</p>
+<p>Evet. Gönderme çubuğunda bir checksum seçin (SUM8, XOR8, CRC-8, CRC-16/MODBUS, CRC-16/CCITT-FALSE veya CRC-32); verinizin arkasına, satır sonundan önce eklenir ve önizleme sonucu gösterir. Ayarlar → Araçlar'daki <strong>Checksum hesaplayıcı</strong> göndermeden herhangi bir bayt dizisi üzerinde çalışır.</p>
 </details>
 <details><summary>Gelen veri neden birkaç satıra bölünüyor (ya da tek satırda birleşiyor)?</summary>
 <p>LinkJig gelen baytları paketlere ayırır. Varsayılan olarak 20 ms boyunca veri gelmezse paket biter (<strong>Boşluk</strong>). Ayarlar → Paket çerçeveleme'den bunun yerine ayraç baytlarında (ör. <code>0D 0A</code>) bölebilir ya da her okumayı geldiği gibi gösterebilirsiniz (<strong>Ham</strong>).</p>
@@ -228,31 +228,6 @@ main.home { max-width:1080px; }
 <details><summary>Terminal ne kadar geçmiş tutar?</summary>
 <p>Ayarlar → Terminal → <strong>Bellekte tutulan satır</strong> ile 1.000 ile 1.000.000 satır arasında ayarlanır (Windows'ta varsayılan 100.000, telefonda 20.000). Dolunca en eski satırlar önce gider. Daha uzun oturumlar için <strong>Her oturumu diske kaydet</strong>'i açın: kayıtta böyle bir sınır yoktur, 5 MB'lık dosyalara bölünür.</p>
 </details>
-<h2>Araçlar</h2>
-<details><summary>LinkJig Modbus konuşabilir mi?</summary>
-<p>Evet. Terminalin ⋯ menüsünden ya da komut paletinden <strong>Modbus</strong>'ı açın. Mevcut bağlantınızın üzerinde çalışan bir Modbus master'dır: seri bağlantıda RTU, TCP bağlantıda TCP (çerçeve kendiliğinden seçilir, elle değiştirilebilir). Bobin, ayrık giriş, tutma ve giriş yazmaçlarını okuyup yazabilir (fonksiyon 01-06, 15, 16), değerleri UINT16, INT16, HEX, BIN, 32 bit tamsayı ya da kayan noktalı olarak, her sözcük sırasıyla gösterebilir ve okumayı 0,5-5 sn'de bir tekrarlayabilirsiniz. <strong>Grafiğe gönder</strong> okunan her değeri çizer. Demo cihazda donanımsız denemek için bir Modbus benzetimi vardır.</p>
-</details>
-<details><summary>LinkJig bir MQTT broker'ıyla konuşabilir mi?</summary>
-<p>Evet. Terminalin ⋯ menüsünden ya da komut paletinden <strong>MQTT</strong>'yi aç. Broker adresini ve portu gir (TLS isteğe bağlı), <code>#</code> gibi bir konu filtresine abone ol, QoS 0-2 ve retain ile yayınla. Mesajlar terminal satırı gibi gelir, süzülebilir; yükteki sayılar (JSON içindekiler de) grafiğe çizilir, her konu bir çizgi. Parola hiçbir zaman kaydedilmez. Bu cihazdaki demo broker <code>demo/temperature</code> ve <code>demo/humidity</code> yayınlar; ağ olmadan deneyebilirsin.</p>
-</details>
-<details><summary>LinkJig bir ESP8266 ya da ESP32'ye yazılım yükleyebilir mi?</summary>
-<p>Evet. Kartın UART'ına bağlı bir seri port bağla (USB-seri adaptör ya da OTG kablolu telefon), <strong>ESP flaşlayıcı</strong>'yı aç, bir <code>.bin</code> dosyası ve flaş adresini seç, yaz. LinkJig DTR/RTS ile indirme moduna girebilir, çipi tanır, sonucu MD5 ile doğrular (ESP32'de; ESP8266'nın yerleşik yükleyicisi bunu yapamaz) ve kartı yeniden başlatır. Yalnız çipin kendi yükleyicisini kullanır; eski içeriği geri okuyamaz: yedek alınmaz, üzerine yazmadan önce onay ister. Diğer çipler (ESP32-S2, S3, C3…) desteklenmiyor diye bildirilir. LinkJig bağımsız bir yazılımdır, Espressif ile bağlantılı değildir.</p>
-</details>
-<details><summary>I2C sensörlerini okuyabilir ya da SPI flaş programlayabilir miyim?</summary>
-<p>Evet, CH341A USB adaptörüyle; Windows'ta ve OTG kablolu Android'de. <strong>Hattı tara</strong> cevap veren I2C adreslerini listeler; tanınan çiplere kart açılır: BMP280 (sıcaklık, basınç), DS1307/DS3231 saatler (oku, PC ya da telefon saatinden ayarla) ve AT24C EEPROM'lar (oku, yaz, yedekle, geri yükle). SPI flaşta tüm çipi dosyaya yedekleyebilir, silebilir, dosya yazıp doğrulayabilirsiniz. Her silme ya da yazmadan önce LinkJig önce yedek kaydettirir ve onay ister. Ayrıca: MPU-6050 (ivme, dönüş, sıcaklık), ADS1115 (dört analog giriş) ve metin ya da deneme deseni yazabileceğin SSD1306 OLED ekran. DS1307 saat paneli ve OLED paneli kilitlidir: Android'de her biri, izlemeyi seçtiğiniz iki kısa video reklamla kalıcı açılır; bilgisayara telefonunuzdaki kod girilir. BMP280, ham register okuma/yazma ve kendi çip profilleriniz kilitli değildir.</p>
-</details>
-<details><summary>LinkJig'in tanımadığı çipleri ekleyebilir ya da başkalarının profillerini kullanabilir miyim?</summary>
-<p>Evet. <strong>Ayarlar → Cihaz profilleri</strong>'ni açın. <strong>Benim</strong> sekmesi bir <code>.ljdev</code> dosyası (<strong>Dosya içe aktar</strong>) ya da yapıştırılan metin (<strong>Metin yapıştır</strong>) alır. <strong>Topluluk</strong> imzalı kütüphanedeki profilleri listeler; <strong>Yeni profilleri denetle</strong> ve ardından <strong>İndir</strong>'e basmadan hiçbir şey indirilmez. <strong>Denetle</strong> (ve İndir) önce profilin ne göndereceğini, hangi register'lara yazdığını ve riskini gösterir; siz onaylarsanız kaydeder. Profil yalnızca veridir, kod çalıştırmaz. Hiçbir bakımcının incelemediği profilde turuncu şerit çıkar; ilk yazmadan önce gidecek baytları görür ve onaylarsınız. "Güvenli görünüyor" çipinizde çalıştığı anlamına hiçbir zaman gelmez.</p>
-</details>
-<details><summary>Verimi nasıl çizdiririm?</summary>
-<p>Okumaları <code>ad=değer</code> biçiminde yazdırın (örneğin <code>sicaklik=23.5 nem=48</code>) ve <strong>Grafik</strong>'i açın. Her ad bir seri olur. Duraklat, yakınlaştır ve imleç araçlarını kullanın, sonra CSV ya da PNG olarak dışa aktarın. Modbus ve I2C okumaları da aynı grafiğe gönderilebilir. <strong>Tetik</strong> bir seviye çizgisi çizer ve ilk geçişte grafiği durdurur; <strong>Ölç</strong> ekrandaki aralığın min, maks, ort ve tepe-tepe değerini gösterir.</p>
-</details>
-<details><summary>İhtiyacım olmayan satırları gizleyebilir miyim?</summary>
-<p>Evet. <strong>Filtre</strong>, bir desenle başlayan, içeren ya da eşleşen (düzenli ifade ya da HEX ön ek) satırları uzunluğa göre ya da yalnızca ilk N karakteri gösterir veya gizler. Gönderdiğiniz satırlar ve durum satırları hep görünür kalır. Filtre profile kaydedilir, grafik de onu kullanır.</p>
-</details>
-<details><summary>Aynı anda iki bağlantı kullanabilir miyim?</summary>
-<p>Evet. Terminalin ⋯ menüsünden <strong>Çift terminal</strong>'i açın. Her terminal kendi bağlantısını kurar: örneğin birinde seri porttaki ESP modülü, diğerinde onun Wi-Fi üzerinden açtığı TCP sunucusu ya da PC'de iki seri port. Geniş ekranda yan yana, telefonda sekme olarak durur. <strong>Birleşik zaman çizelgesi</strong> ikisini tek çizelgeye koyar; bir tarafın gönderdiğini diğer tarafta alındığı satırla eşleştirir ve aradaki gecikmeyi gösterir. Android'de aynı anda yalnız bir USB seri, USB HID veya Klasik Bluetooth bağlantısı açılabilir; ikincisi için ağ ya da BLE kullanın.</p>
-</details>
 <h2>Modüller</h2>
 <details><summary>Modül nedir?</summary>
 <p>Belirli bir cihaz türü için hazır paket: kısa açıklamalı günlük komutlar ve salt okunur sağlık kontrolü gibi hazır görevler. İlkleri AT modülleri, Espressif AT yazılımı çalıştıran ESP8266 kartları (ESP-01, NodeMCU) ve yerleşik Demo cihazı için. <strong>Modüller</strong>'i açın, cihazınızınkini seçin ve bağlanın. Geri alınması zor komutlar gönderilmeden önce sorar. Cihazınız listede yok mu? <strong>Modül iste</strong> bize bir e-posta açar.</p>
@@ -262,10 +237,10 @@ main.home { max-width:1080px; }
 </details>
 <h2>Makrolar, tetikleyiciler ve senaryolar</h2>
 <details><summary>Makro nedir?</summary>
-<p>Bir düğmeye kaydedilmiş komut. Terminalin altındaki makro şeridinde dokunun ya da Windows'ta F1–F12'ye basın. Shift+F1–F12 makroyu düzenler. Makrolar sayfasındayken F1–F12 tek başına düzenler.</p>
+<p>Bir düğmeye kaydedilmiş komut. Terminalin altındaki makro şeridinde dokunun ya da Windows'ta F1–F12'ye basın. Shift+F1–F12 makroyu düzenler.</p>
 </details>
 <details><summary>Tetikleyici nedir?</summary>
-<p>Gelen her paketi bir metne, aynen bir satıra, HEX baytlarına (<code>??</code> joker baytla), bir sayı aralığına ya da ileri düzeyde regex desenine göre izleyen kural. Eşleşince LinkJig cevap gönderebilir, satırı logda işaretleyebilir, bip sesi çıkarabilir, anlık görüntü kaydedebilir ya da çalışan senaryoyu durdurabilir. Tetikleyicilerle bir cihaza otomatik cevap verir ya da bir cihazı taklit edersiniz.</p>
+<p>Gelen her paketi bir metin, hex (<code>??</code> joker baytla) veya regex desenine göre izleyen kural. Eşleşince LinkJig cevap gönderebilir, satırı logda işaretleyebilir, bip sesi çıkarabilir, anlık görüntü kaydedebilir ya da çalışan senaryoyu durdurabilir. Tetikleyicilerle bir cihaza otomatik cevap verir ya da bir cihazı taklit edersiniz.</p>
 </details>
 <details><summary>Senaryo nedir?</summary>
 <p>Tekrarlanabilir bir test. Her adım bir mesaj gönderir, beklenen cevabı zaman aşımı içinde bekler ve adımı PASS ya da FAIL olarak işaretler. Hata olunca ne olacağını (devam, yeniden dene ya da dur) ve kaç tur çalışacağını siz seçersiniz. Sonucu metin raporu veya CSV tablo olarak kaydedin.</p>
@@ -281,7 +256,7 @@ main.home { max-width:1080px; }
 </details>
 <h2>Loglar ve dosyalar</h2>
 <details><summary>Loglarım nerede?</summary>
-<p>Otomatik oturum kaydı varsayılan olarak kapalıdır; Ayarlar → Terminal'de <strong>Her oturumu diske kaydet</strong>'i açın. Windows'ta loglar <code>Documents\LinkJig\logs</code> klasörüne gider (tetikleyici kayıtları <code>trigger-logs</code> içinde). Android'de uygulamanın içinde kalır; Loglar ekranındaki <strong>Kopyasını kaydet…</strong> ile bir logu gönderebilir ya da başka yere kaydedebilirsiniz. Mevcut terminali istediğiniz an menüsünden de kaydedebilirsiniz (Windows'ta Ctrl+Shift+S).</p>
+<p>Otomatik oturum kaydı varsayılan olarak kapalıdır; Ayarlar → Terminal'de <strong>Her oturumu diske kaydet</strong>'i açın. Windows'ta loglar <code>Documents\LinkJig\logs</code> klasörüne gider (tetikleyici anlık görüntüleri <code>snapshots</code> içinde). Android'de uygulamanın içinde kalır; Loglar ekranındaki <strong>Kopyasını kaydet…</strong> ile bir logu gönderebilir ya da başka yere kaydedebilirsiniz. Mevcut terminali istediğiniz an menüsünden de kaydedebilirsiniz (Windows'ta Ctrl+Shift+S).</p>
 </details>
 <details><summary>TXT, CSV veya RAW: hangisi neyi saklar?</summary>
 <p>TXT terminali gördüğünüz gibi, zaman ve RX/TX etiketleriyle saklar. CSV her paketi bir satırda zaman, yön, uzunluk, hex ve metinle tablo programı için saklar. RAW yalnız alınan baytları geldiği gibi saklar: <code>0x00</code> dahil her bayt, paketler arasına hiçbir şey eklenmez.</p>
@@ -317,9 +292,6 @@ main.home { max-width:1080px; }
 </details>
 <details><summary>Bir sorunu nasıl bildiririm?</summary>
 <p>Ayarlar → Yardım → <strong>Geri bildirim gönder</strong> e-posta uygulamanızı raporla birlikte açar; raporu önce siz okursunuz. E-posta uygulamanız yoksa <strong>Sorun raporu oluştur</strong> ile raporu kopyalayıp <a href="mailto:linkjig.app@gmail.com">linkjig.app@gmail.com</a> adresine yazın. Uygulama kendiliğinden kapandıysa aynı menüdeki <strong>Çökme raporları</strong>'ndan raporu da ekleyin. Rapor uygulama, sistem, bağlantı ve takılı cihaz bilgilerini içerir; terminal verisi, seri numarası veya adres asla içermez.</p>
-</details>
-<details><summary>Markalar</summary>
-<p>Espressif, Modbus, MQTT, Bluetooth, Nordic, Microchip ve FTDI gibi adlar ilgili sahiplerinin markasıdır; LinkJig bunlarla bağlantılı değildir.</p>
 </details>
 </main></body>
 </html>
