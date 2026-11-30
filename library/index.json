@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-11-25",
+  "updated": "2026-11-30",
   "packs": [
     {
       "id": "demo-tour",
@@ -50,6 +50,23 @@
       "size": 41424,
       "sha256": "a593520cf39bb858c33427e2ac0b21df7941bbaaa7d7daf00088250052b42b1e",
       "file": "modules/esp8266-at.ljm"
+    },
+    {
+      "id": "hc05",
+      "title": "HC-05",
+      "description": "Classic Bluetooth serial module",
+      "category": "Modules",
+      "author": "LinkJig",
+      "license": "Proprietary",
+      "links": [
+        "serial"
+      ],
+      "version": "1.0.0",
+      "size": 13768,
+      "sha256": "750028fec8c579aa649619c7dc271f5972a0c3c2b2b51ed85987d2a8571f1d6d",
+      "file": "modules/hc05.ljm",
+      "format": 2,
+      "unlockAds": 3
     }
   ]
 }
