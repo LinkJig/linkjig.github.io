@@ -426,6 +426,56 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linkjig.github.io/posts/find-baud-rate.html"/>
   </url>
   <url>
+    <loc>https://linkjig.github.io/posts/hc05-find-baud-check.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linkjig.github.io/posts/hc05-find-baud-check.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://linkjig.github.io/posts/hc05-find-baud-check-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://linkjig.github.io/posts/hc05-find-baud-check-es.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://linkjig.github.io/posts/hc05-find-baud-check-de.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://linkjig.github.io/posts/hc05-find-baud-check-pt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linkjig.github.io/posts/hc05-find-baud-check.html"/>
+  </url>
+  <url>
+    <loc>https://linkjig.github.io/posts/hc05-find-baud-check-tr.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linkjig.github.io/posts/hc05-find-baud-check.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://linkjig.github.io/posts/hc05-find-baud-check-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://linkjig.github.io/posts/hc05-find-baud-check-es.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://linkjig.github.io/posts/hc05-find-baud-check-de.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://linkjig.github.io/posts/hc05-find-baud-check-pt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linkjig.github.io/posts/hc05-find-baud-check.html"/>
+  </url>
+  <url>
+    <loc>https://linkjig.github.io/posts/hc05-find-baud-check-es.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linkjig.github.io/posts/hc05-find-baud-check.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://linkjig.github.io/posts/hc05-find-baud-check-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://linkjig.github.io/posts/hc05-find-baud-check-es.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://linkjig.github.io/posts/hc05-find-baud-check-de.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://linkjig.github.io/posts/hc05-find-baud-check-pt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linkjig.github.io/posts/hc05-find-baud-check.html"/>
+  </url>
+  <url>
+    <loc>https://linkjig.github.io/posts/hc05-find-baud-check-de.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linkjig.github.io/posts/hc05-find-baud-check.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://linkjig.github.io/posts/hc05-find-baud-check-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://linkjig.github.io/posts/hc05-find-baud-check-es.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://linkjig.github.io/posts/hc05-find-baud-check-de.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://linkjig.github.io/posts/hc05-find-baud-check-pt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linkjig.github.io/posts/hc05-find-baud-check.html"/>
+  </url>
+  <url>
+    <loc>https://linkjig.github.io/posts/hc05-find-baud-check-pt.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linkjig.github.io/posts/hc05-find-baud-check.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://linkjig.github.io/posts/hc05-find-baud-check-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://linkjig.github.io/posts/hc05-find-baud-check-es.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://linkjig.github.io/posts/hc05-find-baud-check-de.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://linkjig.github.io/posts/hc05-find-baud-check-pt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linkjig.github.io/posts/hc05-find-baud-check.html"/>
+  </url>
+  <url>
     <loc>https://linkjig.github.io/posts/modbus-crc.html</loc>
     <lastmod>2026-11-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://linkjig.github.io/posts/modbus-crc.html"/>
