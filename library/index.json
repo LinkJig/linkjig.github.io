@@ -78,9 +78,9 @@
       "links": [
         "serial"
       ],
-      "version": "1.0.1",
-      "size": 11677,
-      "sha256": "61cec918f9319aac21ec5a55da848bb17ce5f9cf5fd94085d9262baa9bf56695",
+      "version": "1.0.2",
+      "size": 11716,
+      "sha256": "d32777b1202495ee2cecff6f5822f597d7f77a584ce35c930f9a4a42c7a575eb",
       "file": "modules/hm10.ljm",
       "format": 2,
       "unlockAds": 3
