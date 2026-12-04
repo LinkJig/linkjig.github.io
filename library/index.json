@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "packs": [
     {
       "id": "demo-tour",
@@ -62,8 +62,8 @@
         "serial"
       ],
       "version": "1.0.0",
-      "size": 13768,
-      "sha256": "750028fec8c579aa649619c7dc271f5972a0c3c2b2b51ed85987d2a8571f1d6d",
+      "size": 14015,
+      "sha256": "be5de73359c2f80704eeb0b141bc4e38e99a3dd51e8b090b2c05c745e07b22d6",
       "file": "modules/hc05.ljm",
       "format": 2,
       "unlockAds": 3
