@@ -61,9 +61,9 @@
       "links": [
         "serial"
       ],
-      "version": "1.0.0",
-      "size": 14015,
-      "sha256": "be5de73359c2f80704eeb0b141bc4e38e99a3dd51e8b090b2c05c745e07b22d6",
+      "version": "1.0.1",
+      "size": 14016,
+      "sha256": "bbe6b8febb1e65be8bd559078d88062936a475c0df8a8b263d9f971925584c69",
       "file": "modules/hc05.ljm",
       "format": 2,
       "unlockAds": 3
