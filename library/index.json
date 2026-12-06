@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-06",
   "packs": [
     {
       "id": "demo-tour",
@@ -61,9 +61,9 @@
       "links": [
         "serial"
       ],
-      "version": "1.0.1",
-      "size": 14016,
-      "sha256": "bbe6b8febb1e65be8bd559078d88062936a475c0df8a8b263d9f971925584c69",
+      "version": "1.0.2",
+      "size": 14193,
+      "sha256": "3750c9a4aeba676afd7d251c62c06b7538b465b53eb5261ceeac1b46e608eb56",
       "file": "modules/hc05.ljm",
       "format": 2,
       "unlockAds": 3
@@ -84,6 +84,31 @@
       "file": "modules/hm10.ljm",
       "format": 2,
       "unlockAds": 3
+    }
+  ],
+  "upcoming": [
+    {
+      "id": "rtc",
+      "title": "DS1307 / DS3231",
+      "ads": 2,
+      "release": "2027-02-18"
+    },
+    {
+      "id": "oled",
+      "title": "SSD1306 / SH1106",
+      "ads": 2,
+      "release": "2027-03-08"
+    },
+    {
+      "id": "mpu6050",
+      "title": "MPU-6050",
+      "ads": 2,
+      "release": "2027-03-30"
+    },
+    {
+      "id": "ads1115",
+      "title": "ADS1115",
+      "ads": 2
     }
   ]
 }
