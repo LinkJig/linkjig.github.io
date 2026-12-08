@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "packs": [
     {
       "id": "demo-tour",
@@ -46,9 +46,9 @@
       "links": [
         "serial"
       ],
-      "version": "1.0.4",
-      "size": 41424,
-      "sha256": "a593520cf39bb858c33427e2ac0b21df7941bbaaa7d7daf00088250052b42b1e",
+      "version": "1.0.5",
+      "size": 41558,
+      "sha256": "2d8eb3574f1657a8ebe513206fab660f30f4e57d4a8d9c01bc246046ea8397e9",
       "file": "modules/esp8266-at.ljm"
     },
     {
@@ -61,9 +61,9 @@
       "links": [
         "serial"
       ],
-      "version": "1.0.2",
-      "size": 14193,
-      "sha256": "3750c9a4aeba676afd7d251c62c06b7538b465b53eb5261ceeac1b46e608eb56",
+      "version": "1.0.3",
+      "size": 21548,
+      "sha256": "7e43aa3a50571a596530017343927ccd7898097e262d807450d6558e718bd64a",
       "file": "modules/hc05.ljm",
       "format": 2,
       "unlockAds": 3
@@ -78,9 +78,9 @@
       "links": [
         "serial"
       ],
-      "version": "1.0.4",
-      "size": 11741,
-      "sha256": "f10147278a30c159bde059dd2e113cf58463d0b9ac889525f4249c54ff99ca35",
+      "version": "1.0.5",
+      "size": 14785,
+      "sha256": "4762a2655cdc9ce87780031956d703cb2c0dc251105b6cbbbfcb2c378af8a58f",
       "file": "modules/hm10.ljm",
       "format": 2,
       "unlockAds": 3
@@ -91,19 +91,19 @@
       "id": "rtc",
       "title": "DS1307 / DS3231",
       "ads": 2,
-      "release": "2027-02-18"
+      "release": "2027-02-26"
     },
     {
       "id": "oled",
       "title": "SSD1306 / SH1106",
       "ads": 2,
-      "release": "2027-03-08"
+      "release": "2027-03-17"
     },
     {
       "id": "mpu6050",
       "title": "MPU-6050",
       "ads": 2,
-      "release": "2027-03-30"
+      "release": "2027-03-31"
     },
     {
       "id": "ads1115",
