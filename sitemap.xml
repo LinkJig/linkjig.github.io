@@ -286,6 +286,56 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linkjig.github.io/posts/esp-tcp-server.html"/>
   </url>
   <url>
+    <loc>https://linkjig.github.io/posts/esp-troubleshooting.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linkjig.github.io/posts/esp-troubleshooting.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://linkjig.github.io/posts/esp-troubleshooting-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://linkjig.github.io/posts/esp-troubleshooting-es.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://linkjig.github.io/posts/esp-troubleshooting-de.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://linkjig.github.io/posts/esp-troubleshooting-pt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linkjig.github.io/posts/esp-troubleshooting.html"/>
+  </url>
+  <url>
+    <loc>https://linkjig.github.io/posts/esp-troubleshooting-tr.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linkjig.github.io/posts/esp-troubleshooting.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://linkjig.github.io/posts/esp-troubleshooting-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://linkjig.github.io/posts/esp-troubleshooting-es.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://linkjig.github.io/posts/esp-troubleshooting-de.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://linkjig.github.io/posts/esp-troubleshooting-pt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linkjig.github.io/posts/esp-troubleshooting.html"/>
+  </url>
+  <url>
+    <loc>https://linkjig.github.io/posts/esp-troubleshooting-es.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linkjig.github.io/posts/esp-troubleshooting.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://linkjig.github.io/posts/esp-troubleshooting-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://linkjig.github.io/posts/esp-troubleshooting-es.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://linkjig.github.io/posts/esp-troubleshooting-de.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://linkjig.github.io/posts/esp-troubleshooting-pt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linkjig.github.io/posts/esp-troubleshooting.html"/>
+  </url>
+  <url>
+    <loc>https://linkjig.github.io/posts/esp-troubleshooting-de.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linkjig.github.io/posts/esp-troubleshooting.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://linkjig.github.io/posts/esp-troubleshooting-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://linkjig.github.io/posts/esp-troubleshooting-es.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://linkjig.github.io/posts/esp-troubleshooting-de.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://linkjig.github.io/posts/esp-troubleshooting-pt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linkjig.github.io/posts/esp-troubleshooting.html"/>
+  </url>
+  <url>
+    <loc>https://linkjig.github.io/posts/esp-troubleshooting-pt.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linkjig.github.io/posts/esp-troubleshooting.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://linkjig.github.io/posts/esp-troubleshooting-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://linkjig.github.io/posts/esp-troubleshooting-es.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://linkjig.github.io/posts/esp-troubleshooting-de.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://linkjig.github.io/posts/esp-troubleshooting-pt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linkjig.github.io/posts/esp-troubleshooting.html"/>
+  </url>
+  <url>
     <loc>https://linkjig.github.io/posts/esp-wifi-network.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://linkjig.github.io/posts/esp-wifi-network.html"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://linkjig.github.io/posts/esp-wifi-network-tr.html"/>
