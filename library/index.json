@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-17",
   "packs": [
     {
       "id": "demo-tour",
@@ -78,9 +78,9 @@
       "links": [
         "serial"
       ],
-      "version": "1.0.5",
-      "size": 14785,
-      "sha256": "4762a2655cdc9ce87780031956d703cb2c0dc251105b6cbbbfcb2c378af8a58f",
+      "version": "1.0.6",
+      "size": 14813,
+      "sha256": "93a358eb7f12e5af662d4435e29c5c958ba0afa7224489714834412e7e197771",
       "file": "modules/hm10.ljm",
       "format": 2,
       "unlockAds": 3
@@ -89,7 +89,13 @@
   "upcoming": [
     {
       "id": "rtc",
-      "title": "DS1307 / DS3231",
+      "title": "DS1307",
+      "ads": 2,
+      "release": "2027-02-26"
+    },
+    {
+      "id": "ds3231",
+      "title": "DS3231",
       "ads": 2,
       "release": "2027-02-26"
     },
