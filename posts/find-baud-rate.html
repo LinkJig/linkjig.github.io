@@ -121,7 +121,7 @@ main.home { max-width:1080px; }
 <p class="back"><a href="../index.html">← Home</a></p>
 <h1>Garbled serial output? Find the baud rate from your phone</h1>
 <p>Readable text turning into junk usually means the two sides disagree on the baud rate. You can guess speeds one at a time, or let the terminal try them for you.</p>
-<p>This is a real session: an ESP-01S set to 38400 baud, connected to an Android phone over USB OTG and a USB-UART adapter.</p>
+<p>This is a real session: an ESP-12E set to 38400 baud, connected to an Android phone over USB OTG, using the on-board CH340 USB-UART chip.</p>
 <h2>What a wrong speed looks like</h2>
 <p>At 115200 baud, the module's reply to <code>AT</code> was three unreadable bytes:</p>
 <pre><code>23:42:31.865 TX AT
@@ -141,7 +141,7 @@ OK</code></pre>
 <h2>How it works</h2>
 <ul><li>It tries 18 standard speeds, most common first.</li><li>It sends the command up to twice per speed, because some modules swallow the reply to the first one, and listens for 300 ms.</li><li>Your device may not speak AT. Leave the reply empty to accept any readable text, or leave the command empty to only listen.</li></ul>
 <h2>Limits</h2>
-<ul><li>The device must answer the command, or print readable text.</li><li>Speeds outside the standard list are not tried.</li><li>Live-tested with a CH340 adapter on Android 9. FTDI, CP210x and PL2303 are supported by the driver, but have not been tested on camera yet.</li></ul>
+<ul><li>The device must answer the command, or print readable text.</li><li>Speeds outside the standard list are not tried.</li><li>Live-tested with its on-board CH340 on Android 9. FTDI, CP210x and PL2303 are supported by the driver, but have not been tested on camera yet.</li></ul>
 <h2>Try it</h2>
 <p>Watch the demo on <a href="https://youtube.com/shorts/VMpsSFUgMRc">YouTube</a>. LinkJig is on <a href="https://play.google.com/store/apps/details?id=io.github.linkjig">Google Play</a> and the <a href="https://apps.microsoft.com/detail/9P1LHTD4C96V">Microsoft Store</a>.</p>
 </main></body>

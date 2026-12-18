@@ -121,7 +121,7 @@ main.home { max-width:1080px; }
 <p class="back"><a href="../index.html">← Home</a></p>
 <h1>Make an ESP module broadcast its own Wi-Fi network, from your phone</h1>
 <p>An ESP8266 with AT firmware can create its own Wi-Fi network, so a phone or computer can join it with no router. It takes seven AT commands in the right order. LinkJig sends them for you and checks each reply.</p>
-<p>This is a real session: an ESP-01S with AT firmware 2.2.0, connected to an Android phone over USB OTG and a CH340 USB-UART adapter.</p>
+<p>This is a real session: an ESP-12E with AT firmware 2.2.0, connected to an Android phone over USB OTG, using the on-board CH340 USB-UART chip.</p>
 <h2>Create the network</h2>
 <ol><li>Connect the adapter and open your serial device.</li><li>Open the <strong>Modules</strong> tab, pick <strong>ESP8266</strong>, then <strong>Create a Wi-Fi network</strong>.</li><li>Enter a network name and a password of at least 8 characters. Channel 6 and WPA2 are the defaults.</li><li>Tap <strong>Create network</strong>.</li></ol>
 <p><img src="assets/esp-wifi-network.png" alt="Network is on the air: ESP-bench at 192.168.42.1"></p>
@@ -145,7 +145,7 @@ OK
 OK</code></pre>
 <p>Every command and reply also stays in the terminal, so you can see exactly what was sent.</p>
 <h2>Limits</h2>
-<ul><li><strong>Keep after restart</strong> was off in this session: the network disappears when the module restarts. Turn it on to save it to flash.</li><li>Recorded with AT firmware 2.2.0. Other AT versions may answer differently.</li><li>The factory address of an ESP8266 network is usually 192.168.4.1. This module had been set to 192.168.42.1 before recording.</li><li>Live-tested with a CH340 adapter on Android 9.</li></ul>
+<ul><li><strong>Keep after restart</strong> was off in this session: the network disappears when the module restarts. Turn it on to save it to flash.</li><li>Recorded with AT firmware 2.2.0. Other AT versions may answer differently.</li><li>The factory address of an ESP8266 network is usually 192.168.4.1. This module had been set to 192.168.42.1 before recording.</li><li>Live-tested with its on-board CH340 on Android 9.</li></ul>
 <h2>Try it</h2>
 <p>Watch the demo on <a href="https://youtube.com/shorts/93DMU6oUGoM">YouTube</a>. LinkJig is on <a href="https://play.google.com/store/apps/details?id=io.github.linkjig">Google Play</a> and the <a href="https://apps.microsoft.com/detail/9P1LHTD4C96V">Microsoft Store</a>.</p>
 </main></body>

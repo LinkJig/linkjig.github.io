@@ -121,7 +121,7 @@ main.home { max-width:1080px; }
 <p class="back"><a href="../index.html">← Home</a></p>
 <h1>Is your ESP8266 alive? Check it from your phone</h1>
 <p>Before you debug wiring, firmware or your own code, it helps to know whether the module answers at all. LinkJig sends four read-only AT commands and shows the firmware, Wi-Fi mode and address on one card.</p>
-<p>This is a real session: an ESP-01S with AT firmware 2.2.0, connected to an Android phone over USB OTG and a CH340 USB-UART adapter.</p>
+<p>This is a real session: an ESP-12E with AT firmware 2.2.0, connected to an Android phone over USB OTG, using the on-board CH340 USB-UART chip.</p>
 <h2>Check the module</h2>
 <ol><li>Connect the adapter and open your serial device.</li><li>Open the <strong>Modules</strong> tab, pick <strong>ESP8266</strong>, then <strong>Check the module</strong>.</li><li>Tap <strong>Check</strong>.</li></ol>
 <p><img src="assets/esp-module-check.png" alt="Module is healthy: AT version 2.2.0.0, Wi-Fi mode 1"></p>
@@ -140,7 +140,7 @@ OK
 <h2>It only reads</h2>
 <p>None of the four commands changes a setting on the module. You can run the check as often as you like.</p>
 <h2>Limits</h2>
-<ul><li>Recorded with AT firmware 2.2.0. Other AT versions may answer differently.</li><li>If the check gets no answer, the baud rate may be wrong: see [Find the baud rate from your phone](find-baud-rate.html).</li><li>Live-tested with a CH340 adapter on Android 9.</li></ul>
+<ul><li>Recorded with AT firmware 2.2.0. Other AT versions may answer differently.</li><li>If the check gets no answer, the baud rate may be wrong: see [Find the baud rate from your phone](find-baud-rate.html).</li><li>Live-tested with its on-board CH340 on Android 9.</li></ul>
 <h2>Try it</h2>
 <p>Watch the demo on <a href="https://youtube.com/shorts/bIBlMQhaFw8">YouTube</a>. LinkJig is on <a href="https://play.google.com/store/apps/details?id=io.github.linkjig">Google Play</a> and the <a href="https://apps.microsoft.com/detail/9P1LHTD4C96V">Microsoft Store</a>.</p>
 </main></body>

@@ -236,6 +236,56 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://linkjig.github.io/posts/esp-module-check.html"/>
   </url>
   <url>
+    <loc>https://linkjig.github.io/posts/esp-static-ip.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linkjig.github.io/posts/esp-static-ip.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://linkjig.github.io/posts/esp-static-ip-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://linkjig.github.io/posts/esp-static-ip-es.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://linkjig.github.io/posts/esp-static-ip-de.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://linkjig.github.io/posts/esp-static-ip-pt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linkjig.github.io/posts/esp-static-ip.html"/>
+  </url>
+  <url>
+    <loc>https://linkjig.github.io/posts/esp-static-ip-tr.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linkjig.github.io/posts/esp-static-ip.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://linkjig.github.io/posts/esp-static-ip-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://linkjig.github.io/posts/esp-static-ip-es.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://linkjig.github.io/posts/esp-static-ip-de.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://linkjig.github.io/posts/esp-static-ip-pt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linkjig.github.io/posts/esp-static-ip.html"/>
+  </url>
+  <url>
+    <loc>https://linkjig.github.io/posts/esp-static-ip-es.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linkjig.github.io/posts/esp-static-ip.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://linkjig.github.io/posts/esp-static-ip-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://linkjig.github.io/posts/esp-static-ip-es.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://linkjig.github.io/posts/esp-static-ip-de.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://linkjig.github.io/posts/esp-static-ip-pt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linkjig.github.io/posts/esp-static-ip.html"/>
+  </url>
+  <url>
+    <loc>https://linkjig.github.io/posts/esp-static-ip-de.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linkjig.github.io/posts/esp-static-ip.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://linkjig.github.io/posts/esp-static-ip-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://linkjig.github.io/posts/esp-static-ip-es.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://linkjig.github.io/posts/esp-static-ip-de.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://linkjig.github.io/posts/esp-static-ip-pt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linkjig.github.io/posts/esp-static-ip.html"/>
+  </url>
+  <url>
+    <loc>https://linkjig.github.io/posts/esp-static-ip-pt.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://linkjig.github.io/posts/esp-static-ip.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://linkjig.github.io/posts/esp-static-ip-tr.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://linkjig.github.io/posts/esp-static-ip-es.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://linkjig.github.io/posts/esp-static-ip-de.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://linkjig.github.io/posts/esp-static-ip-pt.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://linkjig.github.io/posts/esp-static-ip.html"/>
+  </url>
+  <url>
     <loc>https://linkjig.github.io/posts/esp-tcp-client.html</loc>
     <lastmod>2026-12-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://linkjig.github.io/posts/esp-tcp-client.html"/>

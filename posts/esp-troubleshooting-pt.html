@@ -121,7 +121,7 @@ main.home { max-width:1080px; }
 <p class="back"><a href="../index-pt.html">← Início</a></p>
 <h1>ESP8266 não responde? Cinco soluções no app</h1>
 <p>Os problemas do ESP8266 mais perguntados, e a solução de cada um, estão no módulo ESP8266 do LinkJig: <strong>Módulos</strong> › <strong>ESP8266</strong> › <strong>Solução de problemas</strong>.</p>
-<p>As soluções vêm de pesquisa em fóruns e foram medidas em um ESP-01S (AT 2.2.0) com adaptador CH340.</p>
+<p>As soluções vêm de pesquisa em fóruns e foram medidas em um ESP-12E (AT 2.2.0) com adaptador CH340.</p>
 <h2>As cinco soluções</h2>
 <ul><li><strong>Sem resposta a nenhum comando:</strong> tente 115200 e depois 9600 baud. TX no RX do módulo, RX no TX, terras juntos. Fim de linha CR LF. EN (CH_PD) em 3,3 V, GPIO0 sem ir ao GND (isso inicia o modo flash).</li><li><strong>Só chegam caracteres ilegíveis:</strong> o baud rate não bate. <strong>Descobrir baud rate</strong> testa cada velocidade com AT e fica com a que responde.</li><li><strong>O módulo fica reiniciando:</strong> o Wi-Fi puxa picos de corrente; a causa comum é uma fonte de 3,3 V fraca ou a saída do USB-TTL. Use uma fonte separada com terra comum.</li><li><strong>Parou de responder depois de mudar o baud:</strong> o AT+UART_DEF gravou a nova velocidade na flash. <strong>Descobrir baud rate</strong> a encontra; o AT+UART_CUR muda só até o próximo reinício.</li><li><strong>Não conecta ao meu Wi-Fi:</strong> o ESP8266 só vê redes de 2,4 GHz, e o modo estação precisa estar ligado (AT+CWMODE=1 ou 3).</li></ul>
 <p><img src="assets/esp-troubleshooting.png" alt="Módulo ESP8266, aba Solução de problemas: Sem resposta a nenhum comando aberto com a solução (o app da imagem está em inglês)"></p>

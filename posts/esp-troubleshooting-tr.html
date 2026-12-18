@@ -121,7 +121,7 @@ main.home { max-width:1080px; }
 <p class="back"><a href="../index-tr.html">← Ana sayfa</a></p>
 <h1>ESP8266 cevap vermiyor mu? Uygulamada beş çözüm</h1>
 <p>ESP8266 hakkında en çok sorulan sorunlar ve her birinin çözümü LinkJig'in ESP8266 modülünde: <strong>Modüller</strong> › <strong>ESP8266</strong> › <strong>Sorun giderme</strong>.</p>
-<p>Çözümler forum araştırmasından geliyor ve CH340 adaptörlü bir ESP-01S (AT 2.2.0) üzerinde ölçüldü.</p>
+<p>Çözümler forum araştırmasından geliyor ve kart üstünde CH340 bulunan bir ESP-12E (AT 2.2.0) üzerinde ölçüldü.</p>
 <h2>Beş çözüm</h2>
 <ul><li><strong>Hiçbir komuta cevap gelmiyor:</strong> önce 115200, sonra 9600 baud dene. TX modülün RX'ine, RX TX'ine, topraklar ortak. Satır sonu CR LF. EN (CH_PD) 3,3 V'ta, GPIO0 GND'ye gitmemeli (flash modunu başlatır).</li><li><strong>Yalnız okunamayan karakterler geliyor:</strong> baud rate uymuyor. <strong>Baud rate bul</strong> her hızı AT ile dener ve cevap vereni tutar.</li><li><strong>Modül sürekli yeniden başlıyor:</strong> Wi-Fi akım tepeleri çeker; genelde zayıf 3,3 V besleme ya da USB-TTL çıkışı sebeptir. Ortak topraklı ayrı bir besleme kullan.</li><li><strong>Baud değiştirdikten sonra cevap vermiyor:</strong> AT+UART_DEF yeni hızı flash'a kaydetti. <strong>Baud rate bul</strong> onu bulur; AT+UART_CUR yalnız bir sonraki yeniden başlatmaya kadar değiştirir.</li><li><strong>Wi-Fi ağıma bağlanamıyor:</strong> ESP8266 yalnız 2,4 GHz ağları görür ve istasyon modu açık olmalı (AT+CWMODE=1 ya da 3).</li></ul>
 <p><img src="assets/esp-troubleshooting.png" alt="ESP8266 modülü, Sorun giderme sekmesi: Hiçbir komuta cevap gelmiyor maddesi çözümüyle açık (görüntüdeki uygulama İngilizce)"></p>

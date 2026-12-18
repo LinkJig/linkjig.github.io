@@ -121,7 +121,7 @@ main.home { max-width:1080px; }
 <p class="back"><a href="../index.html">← Home</a></p>
 <h1>ESP8266 not answering? Five fixes in the app</h1>
 <p>The ESP8266 problems people ask about most, and the fix for each, are inside LinkJig's ESP8266 module: <strong>Modules</strong> › <strong>ESP8266</strong> › <strong>Troubleshooting</strong>.</p>
-<p>The fixes come from forum research and were measured on an ESP-01S (AT 2.2.0) with a CH340 adapter.</p>
+<p>The fixes come from forum research and were measured on an ESP-12E (AT 2.2.0) with its on-board CH340.</p>
 <h2>The five fixes</h2>
 <ul><li><strong>No answer to any command:</strong> try 115200, then 9600 baud. TX goes to the module's RX, RX to its TX, grounds together. Line ending CR LF. EN (CH_PD) at 3.3 V, GPIO0 not to GND (that starts flash mode).</li><li><strong>Only unreadable characters arrive:</strong> the baud rate does not match. <strong>Find baud rate</strong> tries each speed with AT and keeps the one that answers.</li><li><strong>The module keeps restarting:</strong> Wi-Fi draws current peaks; a weak 3.3 V supply or USB-TTL output is the usual cause. Use a separate supply with common ground.</li><li><strong>It stopped answering after a baud change:</strong> AT+UART_DEF saved the new speed in flash. <strong>Find baud rate</strong> locates it; AT+UART_CUR changes it only until the next restart.</li><li><strong>It cannot join my Wi-Fi:</strong> the ESP8266 sees only 2.4 GHz networks, and station mode must be on (AT+CWMODE=1 or 3).</li></ul>
 <p><img src="assets/esp-troubleshooting.png" alt="ESP8266 module, Troubleshooting tab: No answer to any command opened, with the fix"></p>
