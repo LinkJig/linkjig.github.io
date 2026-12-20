@@ -73,3 +73,26 @@ See it in action: [find a baud rate from your phone](https://youtube.com/shorts/
 This repository holds the website, the in-app pack library and these documents. The app itself is
 closed source.
 
+## Guides
+
+- [Garbled serial output? Find the baud rate from your phone](https://linkjig.github.io/posts/find-baud-rate.html)
+- [Modbus CRC added for you, on your phone](https://linkjig.github.io/posts/modbus-crc.html)
+- [USB serial cable slipped? It reconnects itself](https://linkjig.github.io/posts/serial-auto-reconnect.html)
+- [No board at hand? Try the serial terminal anyway](https://linkjig.github.io/posts/serial-demo-device.html)
+- [Serial terminal on a phone: one tap, full log](https://linkjig.github.io/posts/serial-full-terminal.html)
+- [Serial data in HEX: see every line ending](https://linkjig.github.io/posts/serial-hex-view.html)
+- [Macros for your serial device, one tap each](https://linkjig.github.io/posts/serial-macros.html)
+- [Serial log as a text file, two taps on a phone](https://linkjig.github.io/posts/serial-save-log.html)
+- [Search the serial log: jump to the reply you need](https://linkjig.github.io/posts/serial-search-log.html)
+- [Serial device test in one tap: pass or fail](https://linkjig.github.io/posts/serial-test-scenario.html)
+- [Serial auto-reply with triggers, no typing](https://linkjig.github.io/posts/serial-triggers.html)
+- [Join Wi-Fi with an ESP8266, from your phone](https://linkjig.github.io/posts/esp-join-wifi.html)
+- [Is your ESP8266 alive? Check it from your phone](https://linkjig.github.io/posts/esp-module-check.html)
+- [ESP8266 address changes every boot? Fix it](https://linkjig.github.io/posts/esp-static-ip.html)
+- [TCP client to an ESP8266, from your phone](https://linkjig.github.io/posts/esp-tcp-client.html)
+- [Open a TCP server on an ESP8266, from your phone](https://linkjig.github.io/posts/esp-tcp-server.html)
+- [ESP8266 not answering? Five fixes in the app](https://linkjig.github.io/posts/esp-troubleshooting.html)
+- [Make an ESP module broadcast its own Wi-Fi network, from your phone](https://linkjig.github.io/posts/esp-wifi-network.html)
+- [Scan Wi-Fi with an ESP8266, from your phone](https://linkjig.github.io/posts/esp-wifi-scan.html)
+- [HC-05 not answering? Find the baud, then check it](https://linkjig.github.io/posts/hc05-find-baud-check.html)
+- [HM-10 adds extra lines? Here is why](https://linkjig.github.io/posts/hm10-tx-lines.html)
