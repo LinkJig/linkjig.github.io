@@ -13,6 +13,11 @@ https://linkjig.github.io/privacy-tr.html
 https://linkjig.github.io/privacy-es.html
 https://linkjig.github.io/privacy-de.html
 https://linkjig.github.io/privacy-pt.html
+https://linkjig.github.io/posts/esp-internet-time.html
+https://linkjig.github.io/posts/esp-internet-time-tr.html
+https://linkjig.github.io/posts/esp-internet-time-es.html
+https://linkjig.github.io/posts/esp-internet-time-de.html
+https://linkjig.github.io/posts/esp-internet-time-pt.html
 https://linkjig.github.io/posts/esp-join-wifi.html
 https://linkjig.github.io/posts/esp-join-wifi-tr.html
 https://linkjig.github.io/posts/esp-join-wifi-es.html

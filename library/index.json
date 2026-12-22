@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "packs": [
     {
       "id": "demo-tour",
@@ -46,9 +46,9 @@
       "links": [
         "serial"
       ],
-      "version": "1.0.5",
-      "size": 41558,
-      "sha256": "2d8eb3574f1657a8ebe513206fab660f30f4e57d4a8d9c01bc246046ea8397e9",
+      "version": "1.0.6",
+      "size": 59643,
+      "sha256": "b3e6232fad4fd1ae1c1b303e06ae382dd21debfb004415e957a1b00154d81303",
       "file": "modules/esp8266-at.ljm"
     },
     {
@@ -61,9 +61,9 @@
       "links": [
         "serial"
       ],
-      "version": "1.0.3",
-      "size": 21548,
-      "sha256": "7e43aa3a50571a596530017343927ccd7898097e262d807450d6558e718bd64a",
+      "version": "1.0.4",
+      "size": 30724,
+      "sha256": "602130756df9d7af8eaad196aab5af2e2aebaa7db3d83ee8678dd3788778617b",
       "file": "modules/hc05.ljm",
       "format": 2,
       "unlockAds": 3
@@ -78,9 +78,9 @@
       "links": [
         "serial"
       ],
-      "version": "1.0.6",
-      "size": 14813,
-      "sha256": "93a358eb7f12e5af662d4435e29c5c958ba0afa7224489714834412e7e197771",
+      "version": "1.0.7",
+      "size": 21337,
+      "sha256": "a957b257e5ee64440f63a0c2b365e27c137e5d236b7f9cfb6531da7cbbdc7a6f",
       "file": "modules/hm10.ljm",
       "format": 2,
       "unlockAds": 3
@@ -91,31 +91,31 @@
       "id": "rtc",
       "title": "DS1307",
       "ads": 2,
-      "release": "2027-02-26"
+      "release": "2027-05-24"
     },
     {
       "id": "ds3231",
       "title": "DS3231",
       "ads": 2,
-      "release": "2027-02-26"
+      "release": "2027-07-05"
     },
     {
       "id": "oled",
       "title": "SSD1306 / SH1106",
       "ads": 2,
-      "release": "2027-03-17"
+      "release": "2027-08-02"
     },
     {
       "id": "mpu6050",
       "title": "MPU-6050",
       "ads": 2,
-      "release": "2027-03-31"
+      "release": "2027-08-23"
     },
     {
       "id": "ads1115",
       "title": "ADS1115",
       "ads": 2,
-      "release": "2027-05-07"
+      "release": "2027-09-27"
     }
   ]
 }
