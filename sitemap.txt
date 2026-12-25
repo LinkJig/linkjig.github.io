@@ -13,6 +13,11 @@ https://linkjig.github.io/privacy-tr.html
 https://linkjig.github.io/privacy-es.html
 https://linkjig.github.io/privacy-de.html
 https://linkjig.github.io/privacy-pt.html
+https://linkjig.github.io/posts/esp-boot-74880.html
+https://linkjig.github.io/posts/esp-boot-74880-tr.html
+https://linkjig.github.io/posts/esp-boot-74880-es.html
+https://linkjig.github.io/posts/esp-boot-74880-de.html
+https://linkjig.github.io/posts/esp-boot-74880-pt.html
 https://linkjig.github.io/posts/esp-busy-p.html
 https://linkjig.github.io/posts/esp-busy-p-tr.html
 https://linkjig.github.io/posts/esp-busy-p-es.html
