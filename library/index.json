@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-24",
   "packs": [
     {
       "id": "demo-tour",
@@ -47,8 +47,8 @@
         "serial"
       ],
       "version": "1.0.6",
-      "size": 59643,
-      "sha256": "b3e6232fad4fd1ae1c1b303e06ae382dd21debfb004415e957a1b00154d81303",
+      "size": 59398,
+      "sha256": "4d35e3e67ec09ebcd3a275179563a486c818ed0a3a43c497fba60538c43b8b74",
       "file": "modules/esp8266-at.ljm"
     },
     {
